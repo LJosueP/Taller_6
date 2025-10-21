@@ -1,0 +1,15 @@
+body{
+    background-color: #ff0000; /*define color de fondo*/
+}
+
+p{
+    font-family:'Tahoma'; /*define una fuente*/
+    font-size:24px; /*define el tamaño en 24 pixeles*/
+    font-style:inherit; /*define el texto en negrita*/
+    text-align: center; /*define alineación centrada de texto*/
+}
+
+*{
+       color:  #ff0000; /*define color de fondo*/
+
+}
